@@ -20,3 +20,7 @@ Source links are not verification. Event windows are not continuous presence, re
 
 ## Regression checks
 Run `npm test` (Node 20+; built-in node:test; no installation required). Run `npm run check` for syntax checks. The migration is not a source audit, and automated model tests do not replace browser testing. Preserve existing IDs on edits; run validation before importing additional datasets.
+
+## v0.9 relationship view experiment
+
+`src/graph-model.js` builds a source-attributed graph from the canonical historical context records. Each node references its historical event ID; edges record imported ancestry or stimulus claims and certainty. No synthetic universal root is displayed. `src/graph-view.js` owns only diagram presentation and selection, not time. The controller supplies the shared year and map callbacks. The genealogy and chronological branches layouts are two views of the same graph. Selecting a node pans to the attestation origin without changing time; Jump to attestation explicitly changes the global clock. The map origin overlay is independent of the 100-year historical context filter. The end year denotes approximate end of significant use, not proof of extinction; null does not imply continuing use. Future nodes are optional. Primary parent links only; multiple influences and other entity classes are future work. The graph is intentionally opt-in on mobile.

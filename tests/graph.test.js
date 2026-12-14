@@ -1,0 +1,10 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFile} from 'node:fs/promises';
+import {buildScriptGraph,graphSubset,graphLayout,nodeState} from '../src/graph-model.js';
+const data=JSON.parse(await readFile(new URL('../data/history-events.json',import.meta.url),'utf8'));
+const g=buildScriptGraph(data);
+test('graph has one node per imported script and no dangling edges',()=>{assert.equal(g.nodes.length,164);assert.ok(g.edges.every(e=>g.byId.has(e.from)&&g.byId.has(e.to)))});
+test('future, attested and ended states use the shared calendar',()=>{assert.equal(nodeState(g.byId.get('hangul'),1442),'future');assert.equal(nodeState(g.byId.get('hangul'),1443),'attested');assert.equal(nodeState(g.byId.get('cuneiform'),100),'ended')});
+test('focused neighborhood and family preserve cross-family relationships',()=>{assert.ok(graphSubset(g,{focus:'phoenician',depth:1}).some(n=>n.id==='greek'));assert.ok(graphSubset(g,{family:'greek'}).some(n=>n.id==='phoenician'))});
+test('all nodes get positions in both layouts',()=>{for(const mode of ['tree','chronology']){const l=graphLayout(g,g.nodes,mode);assert.equal(l.positions.size,164);assert.ok(l.rows>0)}});
