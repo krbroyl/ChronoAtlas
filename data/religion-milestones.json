@@ -1,0 +1,299 @@
+[
+  {
+    "religion": "Judaism",
+    "year": -586,
+    "place": "Babylon",
+    "lat": 32.54,
+    "lon": 44.42,
+    "note": "Babylonian exile established a major Jewish diaspora community.",
+    "source": "https://www.myjewishlearning.com/article/jewish-diaspora/"
+  },
+  {
+    "religion": "Judaism",
+    "year": -586,
+    "place": "Jerusalem",
+    "lat": 31.78,
+    "lon": 35.23,
+    "note": "Judean religious center; Babylonian conquest and exile.",
+    "source": "https://www.myjewishlearning.com/article/jewish-diaspora/"
+  },
+  {
+    "religion": "Judaism",
+    "year": -200,
+    "place": "Alexandria",
+    "lat": 31.2,
+    "lon": 29.92,
+    "note": "Large Hellenistic Jewish community by the second century BCE.",
+    "source": "https://www.myjewishlearning.com/article/jewish-diaspora/"
+  },
+  {
+    "religion": "Zoroastrianism",
+    "year": -500,
+    "place": "Iranian plateau",
+    "lat": 34,
+    "lon": 53,
+    "note": "Broadly attested Iranian religious tradition; exact origin and date disputed. Representative regional point.",
+    "source": "https://www.iranicaonline.org/articles/conversion-i/"
+  },
+  {
+    "religion": "Zoroastrianism",
+    "year": 600,
+    "place": "Fars / Persia",
+    "lat": 29.93,
+    "lon": 52.89,
+    "note": "Zoroastrian religious institutions under the Sasanian state.",
+    "source": "https://www.iranicaonline.org/articles/conversion-i/"
+  },
+  {
+    "religion": "Zoroastrianism",
+    "year": 1000,
+    "place": "Gujarat",
+    "lat": 20.2,
+    "lon": 72.8,
+    "note": "Parsi settlement in western India; migration chronology disputed.",
+    "source": "https://www.iranicaonline.org/articles/kerman-13-zoroastrians/"
+  },
+  {
+    "religion": "Zoroastrianism",
+    "year": 1800,
+    "place": "Yazd",
+    "lat": 31.9,
+    "lon": 54.37,
+    "note": "Historic Zoroastrian community in Iran.",
+    "source": "https://www.iranicaonline.org/articles/kerman-13-zoroastrians/"
+  },
+  {
+    "religion": "Buddhism",
+    "year": -350,
+    "place": "Ganges plain",
+    "lat": 25.33,
+    "lon": 83,
+    "note": "Early Buddhist tradition in northern India; representative region.",
+    "source": "https://mprl-series.mpg.de/studies/1/14/index.html"
+  },
+  {
+    "religion": "Buddhism",
+    "year": -200,
+    "place": "Anuradhapura",
+    "lat": 8.35,
+    "lon": 80.4,
+    "note": "Buddhist transmission to Sri Lanka in the late third century BCE.",
+    "source": "https://mprl-series.mpg.de/studies/1/14/index.html"
+  },
+  {
+    "religion": "Buddhism",
+    "year": 200,
+    "place": "Luoyang",
+    "lat": 34.62,
+    "lon": 112.45,
+    "note": "Early Buddhist translation and communities in China.",
+    "source": "https://mprl-series.mpg.de/studies/1/14/index.html"
+  },
+  {
+    "religion": "Buddhism",
+    "year": 600,
+    "place": "Korean peninsula",
+    "lat": 37.57,
+    "lon": 126.98,
+    "note": "Buddhism transmitted from China to Korea by this period; regional point.",
+    "source": "https://mprl-series.mpg.de/studies/1/14/index.html"
+  },
+  {
+    "religion": "Buddhism",
+    "year": 650,
+    "place": "Asuka / Nara region",
+    "lat": 34.49,
+    "lon": 135.82,
+    "note": "Buddhism established in Japan by the early seventh century.",
+    "source": "https://mprl-series.mpg.de/studies/1/14/index.html"
+  },
+  {
+    "religion": "Buddhism",
+    "year": 800,
+    "place": "Tibet",
+    "lat": 29.65,
+    "lon": 91.12,
+    "note": "Buddhist transmission across the Himalayas; representative Lhasa point.",
+    "source": "https://mprl-series.mpg.de/studies/1/14/index.html"
+  },
+  {
+    "religion": "Buddhism",
+    "year": 700,
+    "place": "Palembang",
+    "lat": -2.99,
+    "lon": 104.76,
+    "note": "Srivijaya as a Buddhist study center.",
+    "source": "https://www.metmuseum.org/toah/ht/06/sse"
+  },
+  {
+    "religion": "Buddhism",
+    "year": 825,
+    "place": "Borobudur",
+    "lat": -7.61,
+    "lon": 110.2,
+    "note": "Major Buddhist monument in Java.",
+    "source": "https://www.metmuseum.org/toah/ht/06/sse"
+  },
+  {
+    "religion": "Hindu traditions",
+    "year": -500,
+    "place": "Northern India",
+    "lat": 27,
+    "lon": 80,
+    "note": "Indic religious traditions developed over many centuries; regional marker, not a founding date.",
+    "source": "https://www.metmuseum.org/ja/essays/south-asian-art-and-culture"
+  },
+  {
+    "religion": "Hindu traditions",
+    "year": 600,
+    "place": "Angkor Borei",
+    "lat": 10.99,
+    "lon": 104.99,
+    "note": "Early Hindu and Buddhist sculpture in the Mekong delta region.",
+    "source": "https://www.metmuseum.org/exhibitions/listings/2014/lost-kingdoms"
+  },
+  {
+    "religion": "Hindu traditions",
+    "year": 800,
+    "place": "My Son",
+    "lat": 15.77,
+    "lon": 108.12,
+    "note": "Hindu religious art in Champa.",
+    "source": "https://www.metmuseum.org/exhibitions/listings/2014/lost-kingdoms"
+  },
+  {
+    "religion": "Hindu traditions",
+    "year": 875,
+    "place": "Prambanan",
+    "lat": -7.75,
+    "lon": 110.49,
+    "note": "Hindu temple complex in central Java.",
+    "source": "https://www.metmuseum.org/toah/ht/06/sse"
+  },
+  {
+    "religion": "Christianity",
+    "year": 33,
+    "place": "Jerusalem",
+    "lat": 31.78,
+    "lon": 35.23,
+    "note": "Early Jesus movement; approximate year.",
+    "source": "https://www.khanacademy.org/humanities/world-history/x66f79d8a%3Aempires-and-belief-systems/x66f79d8a%3Ajudaism-and-christianity-4-5/a/article-christianity"
+  },
+  {
+    "religion": "Christianity",
+    "year": 100,
+    "place": "Rome",
+    "lat": 41.9,
+    "lon": 12.49,
+    "note": "Christian communities reached Rome in the first century.",
+    "source": "https://www.khanacademy.org/humanities/world-history/x66f79d8a%3Aempires-and-belief-systems/x66f79d8a%3Ajudaism-and-christianity-4-5/a/article-christianity"
+  },
+  {
+    "religion": "Christianity",
+    "year": 380,
+    "place": "Constantinople",
+    "lat": 41.01,
+    "lon": 28.98,
+    "note": "Nicene Christianity established as imperial religion under Theodosius I.",
+    "source": "https://www.khanacademy.org/humanities/world-history/x66f79d8a%3Aempires-and-belief-systems/x66f79d8a%3Ajudaism-and-christianity-4-5/a/article-christianity"
+  },
+  {
+    "religion": "Christianity",
+    "year": 400,
+    "place": "Aksum",
+    "lat": 14.13,
+    "lon": 38.72,
+    "note": "Christian royal patronage under Ezana during the fourth century.",
+    "source": "https://www.khanacademy.org/humanities/world-history/x66f79d8a%3Aempires-and-belief-systems/x66f79d8a%3Ajudaism-and-christianity-4-5/a/article-christianity"
+  },
+  {
+    "religion": "Christianity",
+    "year": 1517,
+    "place": "Wittenberg",
+    "lat": 51.87,
+    "lon": 12.65,
+    "note": "Reformation milestone; not the arrival of Christianity.",
+    "source": "https://www.britannica.com/event/Reformation"
+  },
+  {
+    "religion": "Christianity",
+    "year": 1550,
+    "place": "Mexico City",
+    "lat": 19.43,
+    "lon": -99.13,
+    "note": "Colonial Catholic missionary expansion in New Spain.",
+    "source": "https://www.britannica.com/place/Mexico/Colonial-period"
+  },
+  {
+    "religion": "Christianity",
+    "year": 1571,
+    "place": "Manila",
+    "lat": 14.6,
+    "lon": 120.98,
+    "note": "Spanish colonial and Catholic missionary expansion.",
+    "source": "https://www.britannica.com/place/Philippines/The-Spanish-period"
+  },
+  {
+    "religion": "Islam",
+    "year": 622,
+    "place": "Medina",
+    "lat": 24.47,
+    "lon": 39.61,
+    "note": "Hijra; establishment of the early Muslim community in Medina.",
+    "source": "https://www.britannica.com/topic/Islam"
+  },
+  {
+    "religion": "Islam",
+    "year": 630,
+    "place": "Mecca",
+    "lat": 21.42,
+    "lon": 39.83,
+    "note": "Mecca incorporated into the early Muslim polity.",
+    "source": "https://www.britannica.com/topic/Islam"
+  },
+  {
+    "religion": "Islam",
+    "year": 661,
+    "place": "Damascus",
+    "lat": 33.51,
+    "lon": 36.29,
+    "note": "Umayyad caliphate centered in Damascus. Political milestone, not population conversion.",
+    "source": "https://www.britannica.com/topic/Islam"
+  },
+  {
+    "religion": "Islam",
+    "year": 762,
+    "place": "Baghdad",
+    "lat": 33.31,
+    "lon": 44.36,
+    "note": "Abbasid capital founded.",
+    "source": "https://www.britannica.com/topic/Islam"
+  },
+  {
+    "religion": "Islam",
+    "year": 1325,
+    "place": "Mali / Timbuktu",
+    "lat": 16.77,
+    "lon": -3.01,
+    "note": "Muslim scholarly and trading networks in the Mali Empire era. Regional marker.",
+    "source": "https://www.britannica.com/place/Mali-historical-empire-Africa"
+  },
+  {
+    "religion": "Islam",
+    "year": 1400,
+    "place": "Northern Sumatra",
+    "lat": 5.18,
+    "lon": 97.15,
+    "note": "Muslim trading and political communities developed gradually in maritime Southeast Asia.",
+    "source": "https://mei.nus.edu.sg/publication/insight-55-the-spread-of-islam-in-southeast-asia-c-1275-c-1625/"
+  },
+  {
+    "religion": "Islam",
+    "year": 1500,
+    "place": "Malacca",
+    "lat": 2.2,
+    "lon": 102.25,
+    "note": "Muslim sultanate and trade hub; gradual regional spread.",
+    "source": "https://mei.nus.edu.sg/publication/insight-55-the-spread-of-islam-in-southeast-asia-c-1275-c-1625/"
+  }
+]
